@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "repo": "Maze-game",
+  "updatedAt": "2026-12-11T18:20:59Z",
+  "items": [
+    {
+      "type": "video",
+      "src": "maze_gameplay.mp4",
+      "poster": "maze_gameplay.poster.webp",
+      "title": "Greenfoot Maze Game \u2014 Complete Run",
+      "width": 1080,
+      "height": 1080,
+      "duration": 17.07,
+      "hasAudio": true,
+      "fit": "contain"
+    }
+  ]
+}
